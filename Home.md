@@ -3,7 +3,7 @@ Welcome to the Coelacanth wiki!
 ## Why
 
 I was looking for an attractive freeware serif ‘text’ font for general typesetting.
-Of the hundreds of thousands of free fonts on the web, only a tiny handful are suitable for plain text. Some of these have bold and italic variants, perhaps even small capitals; but almost none offer different optical sizes. I didn't find a single freeware font that offered a rich set of glyphs, weights and optical sizes — until now.
+Of the hundreds of thousands of free fonts on the web, only a tiny handful are suitable for plain text. Some of these have bold and italic variants, perhaps even small capitals; but almost none offer different optical sizes. I didn't find a single freeware font that offered a rich set of glyphs, weights and optical sizes.
 
 ## What
 
