@@ -11,7 +11,7 @@ Taking up the challenge, I've been creating _Coelacanth_, a type family inspired
 
 ## Where it's at
 
-_Coelacanth_ is a work in progress. It offers most extended Latin characters plus Greek and Cyrillic, as well as small and petite caps, contextual glyph variants and advanced kerning. These are most complete in the Regular font, with much work still to do in the other fonts. My immediate goal is to get a the most common glyphs and features working in regular, italic, bold and bold-italic, to achieve a rudimentary usable type-family. After that, the goal will be to improve support for a wider range of glyphs plus small and petite caps across all fonts, including for different optical-size fonts, allowing elegant type at very large and very small sizes.
+_Coelacanth_ is a work in progress. It offers most extended Latin characters plus Greek and Cyrillic, as well as small and petite caps, contextual glyph variants and advanced kerning. These are most complete in the Regular font, with much work still to do in the other fonts. My immediate goal is to get the most common glyphs and features working in regular, italic, bold and bold-italic, to achieve a rudimentary usable type-family. After that, the goal will be to improve support for a wider range of glyphs plus small and petite caps across all fonts, including for different optical-size fonts, allowing elegant type at very large and very small sizes.
 
 The italic is the least complete, and is a totally new design, quite different to the Arrighi that has standardly accompanied Centaur. Arrighi was an independent design with no relationship to Centaur; and I hope to give the new italic a stronger link to Centaur‘s distinctive DNA. An alternative italic closer to Arrighi may eventually be offered as well, but first things first.
 
@@ -21,4 +21,4 @@ The most recent releases of the OTF font files are available at the [Open Font L
 
 Full releases are made very infrequently because I don't have an automatic build script yet, and each interpolated font needs a host of manual adjustments. It's a laborious process.
 
-It's my hope that others might become inspired to help with this massive project. Drop me a line.
+It's my hope that others might become inspired to help with this massive project. Help with letterspacing, kerning, scripting, foreign scripts, or whatever. Drop me a line.
